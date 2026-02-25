@@ -1,0 +1,125 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 420px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+h1 { text-align: center; margin-bottom: 5px; }
+
+#datetime {
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-bottom: 8px;
+}
+
+textarea { resize: none; height: 60px; }
+
+.color-group {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 8px;
+}
+
+.color-btn {
+    flex: 1;
+    padding: 6px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    font-size: 12px;
+}
+
+.green { background: #28a745; }
+.blue { background: #007bff; }
+.gold { background: #d4af37; }
+
+.add-btn {
+    width: 100%;
+    padding: 8px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+ul { list-style: none; padding: 0; margin-top: 15px; }
+
+li {
+    background: #f3f3f3;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.task-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.task-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.task-details {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, opacity 0.3s ease;
+    opacity: 0;
+}
+
+.task-details.open {
+    max-height: 200px;
+    opacity: 1;
+}
+
+.completed .task-title span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.deadline {
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(255,0,0,0.6); }
+    70% { box-shadow: 0 0 0 10px rgba(255,0,0,0); }
+    100% { box-shadow: 0 0 0 0 rgba(255,0,0,0); }
+}
+
+.delete-btn {
+    background: red;
+    border: none;
+    padding: 4px 6px;
+    color: white;
+    border-radius: 4px;
+    font-size: 12px;
+}

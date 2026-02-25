@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Engine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📝 Task Engine</h1>
+    <div id="datetime"></div>
+
+    <div class="input-group">
+        <input type="text" id="taskInput" placeholder="Judul tugas...">
+    </div>
+
+    <textarea id="noteInput" placeholder="Catatan (opsional)"></textarea>
+    <input type="text" id="githubInput" placeholder="Link GitHub (opsional)">
+
+    <div class="color-group">
+        <button class="color-btn green" onclick="setColor('green')">Observasi</button>
+        <button class="color-btn blue" onclick="setColor('blue')">Test API</button>
+        <button class="color-btn gold" onclick="setColor('gold')">Ngoding</button>
+    </div>
+
+    <button class="add-btn" onclick="addTask()">Tambah</button>
+
+    <ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
